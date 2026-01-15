@@ -1,0 +1,10 @@
+# Benchmark results
+*_results.csv
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python cache (if running script from root)
+__pycache__/
+*.pyc
